@@ -218,7 +218,7 @@ function App() {
         <section id="atendimento" className="section">
           <div className="section-heading">
             <span className="section-heading__eyebrow">Como funciona</span>
-            <h2>Atendimento próximo, claro e cuidadoso em todas as etapas</h2>
+            <h2>Atendimento personalizado, claro e cuidadoso em todas as etapas</h2>
             <p>
               Queremos que você tenha segurança para planejar e tranquilidade para viajar,
               com suporte humano e atenção real ao que importa para a sua experiência.
