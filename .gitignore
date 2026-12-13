@@ -24,3 +24,13 @@ dist-ssr
 *.sw?
 .vercel
 .env*
+
+
+# Devin / agent working files
+DEVIN/
+AGENTS.md
+CLAUDE.md
+.devin/
+_dev.log
+nul
+Fotos e videos/
