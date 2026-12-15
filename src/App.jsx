@@ -3,7 +3,6 @@ import { useEffect, useRef, useState } from 'react'
 import {
   MapPin,
   Clock,
-  Mail,
   Camera,
   Phone,
   Menu,
@@ -431,23 +430,6 @@ function App() {
           </div>
 
           <ul className="contact-channels" aria-label="Outros canais de contato">
-            <li className="contact-channel">
-              <span className="contact-channel__icon">
-                <Mail size={20} aria-hidden="true" />
-              </span>
-              <div className="contact-channel__info">
-                <span className="contact-channel__label">E-mail</span>
-                {contactInfo.consultants.map((consultant) => (
-                  <a
-                    key={consultant.email}
-                    className="contact-channel__value"
-                    href={`mailto:${consultant.email}`}
-                  >
-                    {consultant.email}
-                  </a>
-                ))}
-              </div>
-            </li>
             <li className="contact-channel">
               <span className="contact-channel__icon">
                 <Camera size={20} aria-hidden="true" />
