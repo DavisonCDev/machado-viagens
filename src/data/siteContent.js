@@ -445,6 +445,7 @@ export const contactInfo = {
       name: 'Bruna Santana',
       photoPosition: 'center 20%',
       phone: '+55 11 91955-0417',
+      email: 'bruna@machadoviagens.com.br',
       whatsapp:
         'https://wa.me/5511919550417?text=Ol%C3%A1%2C%20Bruna%21%20Gostaria%20de%20planejar%20minha%20pr%C3%B3xima%20viagem.',
     },
@@ -452,13 +453,13 @@ export const contactInfo = {
       name: 'Letícia Machado',
       photoPosition: 'center 15%',
       phone: '+55 11 98554-3513',
+      email: 'leticia@machadoviagens.com.br',
       whatsapp:
         'https://wa.me/5511985543513?text=Ol%C3%A1%2C%20Let%C3%ADcia%21%20Gostaria%20de%20planejar%20minha%20pr%C3%B3xima%20viagem.',
     },
   ],
   whatsappText:
     'Esqueça o estresse do planejamento. Nós cuidamos de cada detalhe para você só ter o trabalho de fazer as malas. Qual é o seu próximo destino?',
-  email: 'leticia@machadoviagenssp.com',
   instagram: 'https://www.instagram.com/machado.viagenss?igsh=MThlODQwdzZhbmRsZA==',
   hours:
     'Orçamentos: 09h às 18h - segunda a sexta-feira / demais assuntos: assistência 24h',
@@ -469,5 +470,5 @@ export const contactInfo = {
   footerText:
     'Machado Viagens • atendimento personalizado • CNPJ 49.310.241/0001-26',
   privacyPolicy:
-    'A Machado Viagens valoriza a privacidade dos seus clientes. As informações fornecidas são utilizadas exclusivamente para o planejamento e a melhoria dos serviços prestados, não sendo comercializadas ou compartilhadas com terceiros, exceto quando necessário para a execução dos serviços contratados. Em caso de dúvidas, entre em contato pelo e-mail leticia@machadoviagenssp.com.',
+    'A Machado Viagens valoriza a privacidade dos seus clientes. As informações fornecidas são utilizadas exclusivamente para o planejamento e a melhoria dos serviços prestados, não sendo comercializadas ou compartilhadas com terceiros, exceto quando necessário para a execução dos serviços contratados. Em caso de dúvidas, entre em contato pelos e-mails bruna@machadoviagens.com.br ou leticia@machadoviagens.com.br.',
 }

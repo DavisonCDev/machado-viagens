@@ -411,6 +411,12 @@ function App() {
                     {consultant.phone}
                   </span>
                   <a
+                    className="consultant-card__email"
+                    href={`mailto:${consultant.email}`}
+                  >
+                    {consultant.email}
+                  </a>
+                  <a
                     className="btn btn--primary consultant-card__btn"
                     href={consultant.whatsapp}
                     target="_blank"
@@ -431,12 +437,15 @@ function App() {
               </span>
               <div className="contact-channel__info">
                 <span className="contact-channel__label">E-mail</span>
-                <a
-                  className="contact-channel__value"
-                  href={`mailto:${contactInfo.email}`}
-                >
-                  {contactInfo.email}
-                </a>
+                {contactInfo.consultants.map((consultant) => (
+                  <a
+                    key={consultant.email}
+                    className="contact-channel__value"
+                    href={`mailto:${consultant.email}`}
+                  >
+                    {consultant.email}
+                  </a>
+                ))}
               </div>
             </li>
             <li className="contact-channel">
